@@ -1,0 +1,7 @@
+{
+  "name": "AgroAI: Crop Disease Detector",
+  "description": "An AI-powered tool to help farmers and gardeners identify crop diseases from images. Simply upload a photo of a plant leaf, and the AI will analyze it to detect potential diseases, providing descriptions, symptoms, and treatment suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
